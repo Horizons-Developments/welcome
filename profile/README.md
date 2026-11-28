@@ -1,13 +1,13 @@
-# Hey and welcome to Horizons Developments ✨
+# Hey and welcome to Werions Developments ✨
 
 ## 🙋‍♂️ About Us
-Horizons Developments currently consists solely of yours truly ([Timon611](https://github.com/timon611)) and can be supported in some areas by volunteers.
+Werions Developments is a personal project that I founded in 2025 under the name "Hoizons Developments". I’m always open to new ideas, skills, and areas of development, but since I work on various projects by myself, some of them are quite time-consuming. In 2026, the project was renamed to its current name "Werions Developments" to give it a more personal touch and to prevent any potential trademark disputes in the future.
 
 ## 📋 Our Projects
 
-### 🩵 GameIntegrator Dashboard
+### 🩵 GameIntegrator
 
-The dashboard for GameIntegrator - your tool for connecting your gameserver with other integrations and build smart actions without any line of code.
+Your tool for connecting your gameserver with other integrations and build smart actions without any line of code.
 
 > 🟢 Active development
 
@@ -15,25 +15,25 @@ The dashboard for GameIntegrator - your tool for connecting your gameserver with
 
 > SvelteKit - HTML / CSS / JS / Svelte
 
-### 🩵 SCNX Community
+### 🩵 GameHorizons
 
-The landing page for the project “SCNX Community”.
+Your wiki with AI that provides you all info you need for different games.
 
-> 🟡 Paused development
+> 🟢 Active development
 
-> [scnx-community.pages.dev](https://scnx-community.pages.dev)
+> [Currently no public version available]
 
-> HTML / CSS / JS / Svelte
+> SvelteKit - HTML / CSS / JS / Svelte
 
-### 🩵 SCNX Community Dashboard
+### 🩵 ProjectTemplates
 
-The dashboard for the project “SCNX Community”.
+Our internal tool for creating new projects faster - CLI, select, go.
 
-> 🔴 Discontinued development (for now)
+> 🟢 Active development
 
-> [Currently not working due database]
+> [Currently no public version available]
 
-> HTML / CSS / JS / Svelte
+> SvelteKit - HTML / CSS / JS / Svelte
 
 ## ⁉️ FAQs
 
@@ -51,7 +51,7 @@ The dashboard for the project “SCNX Community”.
 
 **Can I work at Horizons Developments?**
 
-> No, unfortunately that’s not possible. Since we are currently not an official company but more a private hobby project, we do not offer paid positions. Nevertheless, you are of course welcome to volunteer to help with our projects - either open an issue on GitHub or contact us via the methods below to get started.
+> No, unfortunately that’s not possible. Since we are currently not an official company but a private hobby project, we do not offer paid positions. Nevertheless, you are of course welcome to volunteer to help with our projects - either open an issue on GitHub or contact us via the methods below to get started.
 
 **Other questions?**
 
@@ -61,11 +61,13 @@ The dashboard for the project “SCNX Community”.
 
 You can reach us at any time via the following contact options:
 
+> GitHub: [Timon611](https://github.com/Timon611)
+
 > Discord: ``@mr.t2010``
 
 > Issue on GitHub
 
-> Email: [horizons-developments@outlook.com](mailto:horizons-developments@outlook.com)
+> Email: [werions-developments@outlook.com](mailto:werions-developments@outlook.com)
 
 We’ll get back to you as soon as possible.
 
@@ -75,10 +77,10 @@ Thanks for stopping by and reading through the info!
 
 Have fun and enjoy developing!
 
---- Timon from Horizons Developments
+--- Timon from Werions Developments
 
 ---
 
-© 2026 Horizons Developments - All rights reserved.
+© 2026 Werions Developments - All rights reserved.
 
-*All projects and their content are the property of Horizons Developments and may not be copied or used in any other way without express permission.*
+*All projects and their content are the property of Werions Developments and may not be copied or used in any other way without express permission.*
